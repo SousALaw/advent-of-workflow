@@ -14,6 +14,8 @@ Open Workflows in Dapr Dev Dashboard and select the printed instance before pres
 
 ## Verification
 
-The [SDK history](history.json) contains selected fields from get_workflow_history in service order for the live run. The [output](output.json) excludes YOYO from the weight and counts five built toys. The tests separately complete SDK tasks in reverse order to exercise the join.
+The [Dapr Dev Dashboard screenshot](event-history.png), [SDK history](history.json) and [manifest](output.json) come from instance `b5f4d4d3c7024bad97d357ec939b79a1`. All six `manufacture` tasks were scheduled before the first one completed. The five accepted toys weigh 5000 grams in total.
+
+The history preserves the order returned by `get_workflow_history`. The tests separately complete SDK tasks in reverse order to exercise the join.
 
 Codex assisted with code, tests, execution and documentation. No cloud bonus claimed.
