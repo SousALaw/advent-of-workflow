@@ -1,0 +1,65 @@
+{
+  "instance": "f36334b371d04a53b2bae0ecf7f3d5fd",
+  "events": [
+    {
+      "type": "workflowStarted",
+      "id": -1,
+      "name": null,
+      "utc": "2026-12-19T06:25:41.349176"
+    },
+    {
+      "type": "executionStarted",
+      "id": -1,
+      "name": "terminal",
+      "utc": "2026-12-19T06:25:41.342357"
+    },
+    {
+      "type": "taskScheduled",
+      "id": 1,
+      "name": "score_conduct",
+      "utc": "2026-12-19T06:25:41.350097"
+    },
+    {
+      "type": "workflowStarted",
+      "id": -1,
+      "name": null,
+      "utc": "2026-12-19T06:25:41.357425"
+    },
+    {
+      "type": "taskCompleted",
+      "id": -1,
+      "name": null,
+      "utc": "2026-12-19T06:25:41.352816"
+    },
+    {
+      "type": "timerCreated",
+      "id": 2,
+      "name": null,
+      "utc": "2026-12-19T06:25:41.357966"
+    },
+    {
+      "type": "timerCreated",
+      "id": 3,
+      "name": null,
+      "utc": "2026-12-19T06:25:41.357966"
+    },
+    {
+      "type": "workflowStarted",
+      "id": -1,
+      "name": null,
+      "utc": "2026-12-19T06:25:56.357885"
+    },
+    {
+      "type": "timerFired",
+      "id": -1,
+      "name": null,
+      "utc": "2026-12-19T06:25:56.357885"
+    },
+    {
+      "type": "executionCompleted",
+      "id": 4,
+      "name": null,
+      "utc": "2026-12-19T06:25:56.358493"
+    }
+  ]
+}
