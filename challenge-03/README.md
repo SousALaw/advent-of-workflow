@@ -21,4 +21,4 @@ For A, press Enter at the first prompt within 15 seconds. The demo client sends 
 
 The dashboard lists two TimerCreated entries. Entry #2 represents the event wait and #3 is the deadline. For A, a local test driver sent Enter at the client prompt after the timer appeared in the SDK history. That keeps the event from arriving before the score is ready.
 
-Codex assisted with implementation, tests, the local runs, documentation and submission. No cloud bonus claimed.
+No cloud bonus claimed.

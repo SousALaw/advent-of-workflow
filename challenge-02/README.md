@@ -18,4 +18,4 @@ The [Dapr Dev Dashboard screenshot](event-history.png), [SDK history](history.js
 
 The history preserves the order returned by `get_workflow_history`. The tests separately complete SDK tasks in reverse order to exercise the join.
 
-Codex assisted with code, tests, execution and documentation. No cloud bonus claimed.
+No cloud bonus claimed.

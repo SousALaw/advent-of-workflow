@@ -18,4 +18,4 @@ Open the printed instance in the dashboard under **Workflows**. The process wait
 
 The [event history](event-history.png) shows the three scheduled activities, their completions and the final result. [output.json](output.json) contains the workflow output. This run used Dapr OSS 1.19.3, Python SDK 1.19.1, a local in-memory actor store and Dev Dashboard 0.0.32 pointed at the sidecar directly. No cloud bonus is claimed.
 
-The three unit tests use a simulated scheduler. The screenshot comes from a separate live Dapr run. Codex assisted with implementation, tests, local execution and documentation.
+The three unit tests use a simulated scheduler. The screenshot comes from a separate live Dapr run.
