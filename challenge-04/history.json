@@ -1,0 +1,41 @@
+{
+  "instance": "0caea9a05cd246baa0fe5020a975587a",
+  "events": [
+    {
+      "type": "workflowStarted",
+      "id": -1,
+      "name": null,
+      "utc": "2026-12-20T05:18:26.409057"
+    },
+    {
+      "type": "executionStarted",
+      "id": -1,
+      "name": "monitor",
+      "utc": "2026-12-20T05:18:26.409057"
+    },
+    {
+      "type": "taskScheduled",
+      "id": 1,
+      "name": "read_telemetry",
+      "utc": "2026-12-20T05:18:26.410575"
+    },
+    {
+      "type": "workflowStarted",
+      "id": -1,
+      "name": null,
+      "utc": "2026-12-20T05:18:26.420519"
+    },
+    {
+      "type": "taskCompleted",
+      "id": -1,
+      "name": null,
+      "utc": "2026-12-20T05:18:26.415120"
+    },
+    {
+      "type": "executionCompleted",
+      "id": 2,
+      "name": null,
+      "utc": "2026-12-20T05:18:26.421023"
+    }
+  ]
+}
