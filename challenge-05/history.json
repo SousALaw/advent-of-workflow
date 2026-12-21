@@ -1,0 +1,353 @@
+{
+  "parent": {
+    "instance": "2cd1813f51494f9f93877a7730dea12e",
+    "events": [
+      {
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null,
+        "utc": "2026-12-21T05:21:02.635704"
+      },
+      {
+        "type": "executionStarted",
+        "id": -1,
+        "name": "district_relay",
+        "scheduledId": null,
+        "utc": "2026-12-21T05:21:02.604092"
+      },
+      {
+        "type": "childWorkflowInstanceCreated",
+        "id": 1,
+        "name": "plan_district",
+        "scheduledId": null,
+        "utc": "2026-12-21T05:21:02.637227"
+      },
+      {
+        "type": "childWorkflowInstanceCreated",
+        "id": 2,
+        "name": "plan_district",
+        "scheduledId": null,
+        "utc": "2026-12-21T05:21:02.637227"
+      },
+      {
+        "type": "childWorkflowInstanceCreated",
+        "id": 3,
+        "name": "plan_district",
+        "scheduledId": null,
+        "utc": "2026-12-21T05:21:02.637227"
+      },
+      {
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null,
+        "utc": "2026-12-21T05:21:02.794217"
+      },
+      {
+        "type": "childWorkflowInstanceCompleted",
+        "id": -1,
+        "name": null,
+        "scheduledId": 1,
+        "utc": "2026-12-21T05:21:02.770145"
+      },
+      {
+        "type": "childWorkflowInstanceCompleted",
+        "id": -1,
+        "name": null,
+        "scheduledId": 2,
+        "utc": "2026-12-21T05:21:02.771198"
+      },
+      {
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null,
+        "utc": "2026-12-21T05:21:02.804121"
+      },
+      {
+        "type": "childWorkflowInstanceCompleted",
+        "id": -1,
+        "name": null,
+        "scheduledId": 3,
+        "utc": "2026-12-21T05:21:02.795809"
+      },
+      {
+        "type": "executionCompleted",
+        "id": 4,
+        "name": null,
+        "scheduledId": null,
+        "utc": "2026-12-21T05:21:02.804643"
+      }
+    ]
+  },
+  "children": [
+    {
+      "instance": "2cd1813f51494f9f93877a7730dea12e-0",
+      "events": [
+        {
+          "type": "workflowStarted",
+          "id": -1,
+          "name": null,
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.640116"
+        },
+        {
+          "type": "executionStarted",
+          "id": -1,
+          "name": "plan_district",
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.637227"
+        },
+        {
+          "type": "taskScheduled",
+          "id": 1,
+          "name": "load_roster",
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.641148"
+        },
+        {
+          "type": "workflowStarted",
+          "id": -1,
+          "name": null,
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.699160"
+        },
+        {
+          "type": "taskCompleted",
+          "id": -1,
+          "name": null,
+          "scheduledId": 1,
+          "utc": "2026-12-21T05:21:02.668813"
+        },
+        {
+          "type": "taskScheduled",
+          "id": 2,
+          "name": "allocate_capacity",
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.700859"
+        },
+        {
+          "type": "workflowStarted",
+          "id": -1,
+          "name": null,
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.737652"
+        },
+        {
+          "type": "taskCompleted",
+          "id": -1,
+          "name": null,
+          "scheduledId": 2,
+          "utc": "2026-12-21T05:21:02.730485"
+        },
+        {
+          "type": "taskScheduled",
+          "id": 3,
+          "name": "seal_manifest",
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.738041"
+        },
+        {
+          "type": "workflowStarted",
+          "id": -1,
+          "name": null,
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.768384"
+        },
+        {
+          "type": "taskCompleted",
+          "id": -1,
+          "name": null,
+          "scheduledId": 3,
+          "utc": "2026-12-21T05:21:02.762038"
+        },
+        {
+          "type": "executionCompleted",
+          "id": 4,
+          "name": null,
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.770145"
+        }
+      ]
+    },
+    {
+      "instance": "2cd1813f51494f9f93877a7730dea12e-1",
+      "events": [
+        {
+          "type": "workflowStarted",
+          "id": -1,
+          "name": null,
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.665427"
+        },
+        {
+          "type": "executionStarted",
+          "id": -1,
+          "name": "plan_district",
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.637227"
+        },
+        {
+          "type": "taskScheduled",
+          "id": 1,
+          "name": "load_roster",
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.666022"
+        },
+        {
+          "type": "workflowStarted",
+          "id": -1,
+          "name": null,
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.699777"
+        },
+        {
+          "type": "taskCompleted",
+          "id": -1,
+          "name": null,
+          "scheduledId": 1,
+          "utc": "2026-12-21T05:21:02.673156"
+        },
+        {
+          "type": "taskScheduled",
+          "id": 2,
+          "name": "allocate_capacity",
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.701494"
+        },
+        {
+          "type": "workflowStarted",
+          "id": -1,
+          "name": null,
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.739219"
+        },
+        {
+          "type": "taskCompleted",
+          "id": -1,
+          "name": null,
+          "scheduledId": 2,
+          "utc": "2026-12-21T05:21:02.733145"
+        },
+        {
+          "type": "taskScheduled",
+          "id": 3,
+          "name": "seal_manifest",
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.739770"
+        },
+        {
+          "type": "workflowStarted",
+          "id": -1,
+          "name": null,
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.770145"
+        },
+        {
+          "type": "taskCompleted",
+          "id": -1,
+          "name": null,
+          "scheduledId": 3,
+          "utc": "2026-12-21T05:21:02.765243"
+        },
+        {
+          "type": "executionCompleted",
+          "id": 4,
+          "name": null,
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.771198"
+        }
+      ]
+    },
+    {
+      "instance": "2cd1813f51494f9f93877a7730dea12e-2",
+      "events": [
+        {
+          "type": "workflowStarted",
+          "id": -1,
+          "name": null,
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.670544"
+        },
+        {
+          "type": "executionStarted",
+          "id": -1,
+          "name": "plan_district",
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.637227"
+        },
+        {
+          "type": "taskScheduled",
+          "id": 1,
+          "name": "load_roster",
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.671051"
+        },
+        {
+          "type": "workflowStarted",
+          "id": -1,
+          "name": null,
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.732080"
+        },
+        {
+          "type": "taskCompleted",
+          "id": -1,
+          "name": null,
+          "scheduledId": 1,
+          "utc": "2026-12-21T05:21:02.700859"
+        },
+        {
+          "type": "taskScheduled",
+          "id": 2,
+          "name": "allocate_capacity",
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.733145"
+        },
+        {
+          "type": "workflowStarted",
+          "id": -1,
+          "name": null,
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.766331"
+        },
+        {
+          "type": "taskCompleted",
+          "id": -1,
+          "name": null,
+          "scheduledId": 2,
+          "utc": "2026-12-21T05:21:02.741996"
+        },
+        {
+          "type": "taskScheduled",
+          "id": 3,
+          "name": "seal_manifest",
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.767877"
+        },
+        {
+          "type": "workflowStarted",
+          "id": -1,
+          "name": null,
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.794217"
+        },
+        {
+          "type": "taskCompleted",
+          "id": -1,
+          "name": null,
+          "scheduledId": 3,
+          "utc": "2026-12-21T05:21:02.787553"
+        },
+        {
+          "type": "executionCompleted",
+          "id": 4,
+          "name": null,
+          "scheduledId": null,
+          "utc": "2026-12-21T05:21:02.795809"
+        }
+      ]
+    }
+  ]
+}
