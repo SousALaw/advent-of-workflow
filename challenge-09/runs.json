@@ -1,0 +1,274 @@
+[
+  {
+    "instance": "1b1dc9aeb8b34ed586bcd42b070a3bc1",
+    "output": {
+      "routeId": "R-9",
+      "version": "v1",
+      "regions": [
+        {
+          "region": "north",
+          "legs": 4
+        },
+        {
+          "region": "east",
+          "legs": 3
+        }
+      ],
+      "totalLegs": 7
+    },
+    "events": [
+      {
+        "time": "2026-12-25T05:39:46.697832",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-25T05:39:42.164162",
+        "type": "executionStarted",
+        "id": -1,
+        "name": "planner_v1",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-25T05:39:46.699328",
+        "type": "timerCreated",
+        "id": 1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-25T05:39:47.234506",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-25T05:39:47.227186",
+        "type": "eventRaised",
+        "id": -1,
+        "name": "dispatch",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-25T05:39:47.235544",
+        "type": "taskScheduled",
+        "id": 2,
+        "name": "plan_region",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-25T05:39:47.252648",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-25T05:39:47.243889",
+        "type": "taskCompleted",
+        "id": -1,
+        "name": null,
+        "scheduledId": 2
+      },
+      {
+        "time": "2026-12-25T05:39:47.253480",
+        "type": "taskScheduled",
+        "id": 3,
+        "name": "plan_region",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-25T05:39:47.274440",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-25T05:39:47.257909",
+        "type": "taskCompleted",
+        "id": -1,
+        "name": null,
+        "scheduledId": 3
+      },
+      {
+        "time": "2026-12-25T05:39:47.275476",
+        "type": "executionCompleted",
+        "id": 4,
+        "name": null,
+        "scheduledId": null
+      }
+    ]
+  },
+  {
+    "instance": "83de382d7ab6466584f989a7489cdd6c",
+    "output": {
+      "routeId": "R-9",
+      "version": "v2",
+      "regions": [
+        {
+          "region": "north",
+          "legs": 4
+        },
+        {
+          "region": "east",
+          "legs": 3
+        }
+      ],
+      "totalLegs": 7,
+      "airspace": "clear"
+    },
+    "events": [
+      {
+        "time": "2026-12-25T05:39:47.218917",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-25T05:39:47.211671",
+        "type": "executionStarted",
+        "id": -1,
+        "name": "planner_v2",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-25T05:39:47.220407",
+        "type": "timerCreated",
+        "id": 1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-25T05:39:47.242311",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-25T05:39:47.234506",
+        "type": "eventRaised",
+        "id": -1,
+        "name": "dispatch",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-25T05:39:47.243381",
+        "type": "childWorkflowInstanceCreated",
+        "id": 2,
+        "name": "region_workflow",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-25T05:39:47.305675",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-25T05:39:47.287953",
+        "type": "childWorkflowInstanceCompleted",
+        "id": -1,
+        "name": null,
+        "scheduledId": 2
+      },
+      {
+        "time": "2026-12-25T05:39:47.306188",
+        "type": "childWorkflowInstanceCreated",
+        "id": 3,
+        "name": "region_workflow",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-25T05:39:47.339188",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-25T05:39:47.334741",
+        "type": "childWorkflowInstanceCompleted",
+        "id": -1,
+        "name": null,
+        "scheduledId": 3
+      },
+      {
+        "time": "2026-12-25T05:39:47.339697",
+        "type": "taskScheduled",
+        "id": 4,
+        "name": "check_airspace",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-25T05:39:47.411474",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-25T05:39:47.405408",
+        "type": "taskFailed",
+        "id": -1,
+        "name": null,
+        "scheduledId": 4
+      },
+      {
+        "time": "2026-12-25T05:39:47.411989",
+        "type": "timerCreated",
+        "id": 5,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-25T05:39:48.412016",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-25T05:39:48.412016",
+        "type": "timerFired",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-25T05:39:48.413231",
+        "type": "taskScheduled",
+        "id": 6,
+        "name": "check_airspace",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-25T05:39:48.444224",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-25T05:39:48.438578",
+        "type": "taskCompleted",
+        "id": -1,
+        "name": null,
+        "scheduledId": 6
+      },
+      {
+        "time": "2026-12-25T05:39:48.445114",
+        "type": "executionCompleted",
+        "id": 7,
+        "name": null,
+        "scheduledId": null
+      }
+    ]
+  }
+]
