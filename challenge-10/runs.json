@@ -1,0 +1,535 @@
+[
+  {
+    "instance": "879e57836ffc474e88f8a5745b1a26a6",
+    "output": {
+      "batchId": "BATCH-19",
+      "crates": [
+        {
+          "crateId": "C1",
+          "itemCount": 4,
+          "weightGrams": 4050
+        },
+        {
+          "crateId": "C2",
+          "itemCount": 4,
+          "weightGrams": 2350
+        },
+        {
+          "crateId": "C3",
+          "itemCount": 4,
+          "weightGrams": 4200
+        }
+      ],
+      "totalItems": 12,
+      "totalWeightGrams": 10600
+    },
+    "events": [
+      {
+        "time": "2026-12-26T05:23:39.805063",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:38.798235",
+        "type": "executionStarted",
+        "id": -1,
+        "name": "pack_batch",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:39.806704",
+        "type": "childWorkflowInstanceCreated",
+        "id": 1,
+        "name": "pack_crate",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:39.806704",
+        "type": "childWorkflowInstanceCreated",
+        "id": 2,
+        "name": "pack_crate",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:39.806704",
+        "type": "childWorkflowInstanceCreated",
+        "id": 3,
+        "name": "pack_crate",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:40.989164",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:40.980275",
+        "type": "childWorkflowInstanceCompleted",
+        "id": -1,
+        "name": null,
+        "scheduledId": 2
+      },
+      {
+        "time": "2026-12-26T05:23:41.713514",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:41.707545",
+        "type": "childWorkflowInstanceCompleted",
+        "id": -1,
+        "name": null,
+        "scheduledId": 1
+      },
+      {
+        "time": "2026-12-26T05:23:41.735755",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:41.730351",
+        "type": "childWorkflowInstanceCompleted",
+        "id": -1,
+        "name": null,
+        "scheduledId": 3
+      },
+      {
+        "time": "2026-12-26T05:23:41.736266",
+        "type": "executionCompleted",
+        "id": 4,
+        "name": null,
+        "scheduledId": null
+      }
+    ]
+  },
+  {
+    "instance": "879e57836ffc474e88f8a5745b1a26a6:0001",
+    "output": {
+      "crateId": "C1",
+      "itemCount": 4,
+      "weightGrams": 4050
+    },
+    "events": [
+      {
+        "time": "2026-12-26T05:23:39.811908",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:39.806704",
+        "type": "executionStarted",
+        "id": -1,
+        "name": "pack_crate",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:39.812980",
+        "type": "taskScheduled",
+        "id": 1,
+        "name": "assemble",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:39.812980",
+        "type": "taskScheduled",
+        "id": 2,
+        "name": "assemble",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:39.812980",
+        "type": "taskScheduled",
+        "id": 3,
+        "name": "assemble",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:39.812980",
+        "type": "taskScheduled",
+        "id": 4,
+        "name": "assemble",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:40.105784",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:40.098809",
+        "type": "taskCompleted",
+        "id": -1,
+        "name": null,
+        "scheduledId": 3
+      },
+      {
+        "time": "2026-12-26T05:23:40.129356",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:40.109749",
+        "type": "taskCompleted",
+        "id": -1,
+        "name": null,
+        "scheduledId": 1
+      },
+      {
+        "time": "2026-12-26T05:23:40.119086",
+        "type": "taskCompleted",
+        "id": -1,
+        "name": null,
+        "scheduledId": 2
+      },
+      {
+        "time": "2026-12-26T05:23:40.419010",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:40.412468",
+        "type": "taskFailed",
+        "id": -1,
+        "name": null,
+        "scheduledId": 4
+      },
+      {
+        "time": "2026-12-26T05:23:40.419532",
+        "type": "timerCreated",
+        "id": 5,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:41.419546",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:41.419546",
+        "type": "timerFired",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:41.420999",
+        "type": "taskScheduled",
+        "id": 6,
+        "name": "assemble",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:41.702707",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:41.695173",
+        "type": "taskCompleted",
+        "id": -1,
+        "name": null,
+        "scheduledId": 6
+      },
+      {
+        "time": "2026-12-26T05:23:41.704251",
+        "type": "executionCompleted",
+        "id": 7,
+        "name": null,
+        "scheduledId": null
+      }
+    ]
+  },
+  {
+    "instance": "879e57836ffc474e88f8a5745b1a26a6:0002",
+    "output": {
+      "crateId": "C2",
+      "itemCount": 4,
+      "weightGrams": 2350
+    },
+    "events": [
+      {
+        "time": "2026-12-26T05:23:39.820359",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:39.806704",
+        "type": "executionStarted",
+        "id": -1,
+        "name": "pack_crate",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:39.836065",
+        "type": "taskScheduled",
+        "id": 1,
+        "name": "assemble",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:39.836065",
+        "type": "taskScheduled",
+        "id": 2,
+        "name": "assemble",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:39.836065",
+        "type": "taskScheduled",
+        "id": 3,
+        "name": "assemble",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:39.836065",
+        "type": "taskScheduled",
+        "id": 4,
+        "name": "assemble",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:40.404992",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:40.397077",
+        "type": "taskCompleted",
+        "id": -1,
+        "name": null,
+        "scheduledId": 1
+      },
+      {
+        "time": "2026-12-26T05:23:40.669660",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:40.663997",
+        "type": "taskCompleted",
+        "id": -1,
+        "name": null,
+        "scheduledId": 2
+      },
+      {
+        "time": "2026-12-26T05:23:40.700665",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:40.694784",
+        "type": "taskCompleted",
+        "id": -1,
+        "name": null,
+        "scheduledId": 3
+      },
+      {
+        "time": "2026-12-26T05:23:40.974736",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:40.967669",
+        "type": "taskCompleted",
+        "id": -1,
+        "name": null,
+        "scheduledId": 4
+      },
+      {
+        "time": "2026-12-26T05:23:40.975886",
+        "type": "executionCompleted",
+        "id": 5,
+        "name": null,
+        "scheduledId": null
+      }
+    ]
+  },
+  {
+    "instance": "879e57836ffc474e88f8a5745b1a26a6:0003",
+    "output": {
+      "crateId": "C3",
+      "itemCount": 4,
+      "weightGrams": 4200
+    },
+    "events": [
+      {
+        "time": "2026-12-26T05:23:39.829439",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:39.806704",
+        "type": "executionStarted",
+        "id": -1,
+        "name": "pack_crate",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:39.838126",
+        "type": "taskScheduled",
+        "id": 1,
+        "name": "assemble",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:39.838126",
+        "type": "taskScheduled",
+        "id": 2,
+        "name": "assemble",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:39.838126",
+        "type": "taskScheduled",
+        "id": 3,
+        "name": "assemble",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:39.838126",
+        "type": "taskScheduled",
+        "id": 4,
+        "name": "assemble",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:40.427667",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:40.412468",
+        "type": "taskFailed",
+        "id": -1,
+        "name": null,
+        "scheduledId": 1
+      },
+      {
+        "time": "2026-12-26T05:23:40.428722",
+        "type": "timerCreated",
+        "id": 5,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:40.695672",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:40.689001",
+        "type": "taskCompleted",
+        "id": -1,
+        "name": null,
+        "scheduledId": 2
+      },
+      {
+        "time": "2026-12-26T05:23:40.935702",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:40.929375",
+        "type": "taskCompleted",
+        "id": -1,
+        "name": null,
+        "scheduledId": 3
+      },
+      {
+        "time": "2026-12-26T05:23:40.994908",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:40.982095",
+        "type": "taskCompleted",
+        "id": -1,
+        "name": null,
+        "scheduledId": 4
+      },
+      {
+        "time": "2026-12-26T05:23:41.427942",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:41.427942",
+        "type": "timerFired",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:41.428463",
+        "type": "taskScheduled",
+        "id": 6,
+        "name": "assemble",
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:41.727763",
+        "type": "workflowStarted",
+        "id": -1,
+        "name": null,
+        "scheduledId": null
+      },
+      {
+        "time": "2026-12-26T05:23:41.721069",
+        "type": "taskCompleted",
+        "id": -1,
+        "name": null,
+        "scheduledId": 6
+      },
+      {
+        "time": "2026-12-26T05:23:41.728795",
+        "type": "executionCompleted",
+        "id": 7,
+        "name": null,
+        "scheduledId": null
+      }
+    ]
+  }
+]
