@@ -1,0 +1,176 @@
+{
+  "instance": "3bf562bac6254becb7d27d4ce68fcdf9",
+  "output": {
+    "launchId": "XMAS-EVE-26",
+    "districts": [
+      {
+        "district": "north-ridge",
+        "sleighLoads": 3,
+        "manifestId": "MAN-north-ridge"
+      },
+      {
+        "district": "glacier-bay",
+        "sleighLoads": 2,
+        "manifestId": "MAN-glacier-bay"
+      },
+      {
+        "district": "aurora-flats",
+        "sleighLoads": 5,
+        "manifestId": "MAN-aurora-flats"
+      }
+    ],
+    "totalSleighLoads": 10,
+    "fuelKg": 900,
+    "fueledBy": "hangar",
+    "status": "launched"
+  },
+  "events": [
+    {
+      "time": "2026-12-27T05:40:01.555255",
+      "type": "workflowStarted",
+      "id": -1,
+      "name": null,
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:40:01.547730",
+      "type": "executionStarted",
+      "id": -1,
+      "name": "launch",
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:40:01.556701",
+      "type": "childWorkflowInstanceCreated",
+      "id": 1,
+      "name": "plan_district",
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:40:01.556701",
+      "type": "childWorkflowInstanceCreated",
+      "id": 2,
+      "name": "plan_district",
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:40:01.556701",
+      "type": "childWorkflowInstanceCreated",
+      "id": 3,
+      "name": "plan_district",
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:40:01.637719",
+      "type": "workflowStarted",
+      "id": -1,
+      "name": null,
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:40:01.583762",
+      "type": "childWorkflowInstanceCompleted",
+      "id": -1,
+      "name": null,
+      "scheduledId": 1
+    },
+    {
+      "time": "2026-12-27T05:40:01.608350",
+      "type": "childWorkflowInstanceCompleted",
+      "id": -1,
+      "name": null,
+      "scheduledId": 2
+    },
+    {
+      "time": "2026-12-27T05:40:01.653999",
+      "type": "workflowStarted",
+      "id": -1,
+      "name": null,
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:40:01.638248",
+      "type": "childWorkflowInstanceCompleted",
+      "id": -1,
+      "name": null,
+      "scheduledId": 3
+    },
+    {
+      "time": "2026-12-27T05:40:01.654516",
+      "type": "taskScheduled",
+      "id": 4,
+      "name": "fuel-sleigh",
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:40:01.669069",
+      "type": "workflowStarted",
+      "id": -1,
+      "name": null,
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:40:01.662151",
+      "type": "taskCompleted",
+      "id": -1,
+      "name": null,
+      "scheduledId": 4
+    },
+    {
+      "time": "2026-12-27T05:40:01.670102",
+      "type": "timerCreated",
+      "id": 5,
+      "name": null,
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:40:34.233149",
+      "type": "workflowStarted",
+      "id": -1,
+      "name": null,
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:40:34.226734",
+      "type": "executionSuspended",
+      "id": -1,
+      "name": null,
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:40:44.285723",
+      "type": "workflowStarted",
+      "id": -1,
+      "name": null,
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:40:44.279924",
+      "type": "executionResumed",
+      "id": -1,
+      "name": null,
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:40:54.782261",
+      "type": "workflowStarted",
+      "id": -1,
+      "name": null,
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:40:54.776120",
+      "type": "eventRaised",
+      "id": -1,
+      "name": "go-no-go",
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:40:54.783408",
+      "type": "executionCompleted",
+      "id": 6,
+      "name": null,
+      "scheduledId": null
+    }
+  ]
+}
