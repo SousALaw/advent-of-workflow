@@ -1,0 +1,209 @@
+{
+  "instance": "b7049dd349954029b8d2867f2ab1b089",
+  "output": {
+    "shipmentId": "SH-21",
+    "toys": [
+      {
+        "toy": "TRAIN",
+        "colour": "red",
+        "paintedBy": "southern-workshop",
+        "attempts": 1
+      },
+      {
+        "toy": "DOLL",
+        "colour": "red",
+        "paintedBy": "southern-workshop",
+        "attempts": 1
+      },
+      {
+        "toy": "KITE",
+        "colour": "red",
+        "paintedBy": "southern-workshop",
+        "attempts": 2
+      }
+    ],
+    "paintAttempts": 4,
+    "carrier": "polar-express",
+    "qualityCheck": {
+      "passed": true,
+      "checkedBy": "southern-workshop"
+    }
+  },
+  "events": [
+    {
+      "time": "2026-12-27T05:36:25.157382",
+      "type": "workflowStarted",
+      "id": -1,
+      "name": null,
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:36:25.150034",
+      "type": "executionStarted",
+      "id": -1,
+      "name": "shipment",
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:36:25.159196",
+      "type": "taskScheduled",
+      "id": 1,
+      "name": "paint",
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:36:25.159196",
+      "type": "taskScheduled",
+      "id": 2,
+      "name": "paint",
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:36:25.159196",
+      "type": "taskScheduled",
+      "id": 3,
+      "name": "paint",
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:36:25.181703",
+      "type": "workflowStarted",
+      "id": -1,
+      "name": null,
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:36:25.170451",
+      "type": "taskCompleted",
+      "id": -1,
+      "name": null,
+      "scheduledId": 1
+    },
+    {
+      "time": "2026-12-27T05:36:25.197358",
+      "type": "workflowStarted",
+      "id": -1,
+      "name": null,
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:36:25.191540",
+      "type": "taskCompleted",
+      "id": -1,
+      "name": null,
+      "scheduledId": 2
+    },
+    {
+      "time": "2026-12-27T05:36:25.229694",
+      "type": "workflowStarted",
+      "id": -1,
+      "name": null,
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:36:25.221856",
+      "type": "taskFailed",
+      "id": -1,
+      "name": null,
+      "scheduledId": 3
+    },
+    {
+      "time": "2026-12-27T05:36:25.230750",
+      "type": "timerCreated",
+      "id": 4,
+      "name": null,
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:36:26.230000",
+      "type": "workflowStarted",
+      "id": -1,
+      "name": null,
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:36:26.230000",
+      "type": "timerFired",
+      "id": -1,
+      "name": null,
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:36:26.231557",
+      "type": "taskScheduled",
+      "id": 5,
+      "name": "paint",
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:36:26.274382",
+      "type": "workflowStarted",
+      "id": -1,
+      "name": null,
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:36:26.268031",
+      "type": "taskCompleted",
+      "id": -1,
+      "name": null,
+      "scheduledId": 5
+    },
+    {
+      "time": "2026-12-27T05:36:26.275974",
+      "type": "timerCreated",
+      "id": 6,
+      "name": null,
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:36:26.275974",
+      "type": "timerCreated",
+      "id": 7,
+      "name": null,
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:36:54.198092",
+      "type": "workflowStarted",
+      "id": -1,
+      "name": null,
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:36:54.191566",
+      "type": "eventRaised",
+      "id": -1,
+      "name": "shipment-confirmed",
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:36:54.199692",
+      "type": "taskScheduled",
+      "id": 8,
+      "name": "quality-check",
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:36:54.216139",
+      "type": "workflowStarted",
+      "id": -1,
+      "name": null,
+      "scheduledId": null
+    },
+    {
+      "time": "2026-12-27T05:36:54.206073",
+      "type": "taskCompleted",
+      "id": -1,
+      "name": null,
+      "scheduledId": 8
+    },
+    {
+      "time": "2026-12-27T05:36:54.217686",
+      "type": "executionCompleted",
+      "id": 9,
+      "name": null,
+      "scheduledId": null
+    }
+  ]
+}
